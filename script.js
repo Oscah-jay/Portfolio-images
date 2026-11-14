@@ -151,7 +151,7 @@ const imageLibrary = [
   },
   {
     name: "NFM",
-    src: "images/ui-ux/nfm.png",
+    src: "images/ui-ux/nfm@2x.png",
     category: "ui-ux"
   },
   {
