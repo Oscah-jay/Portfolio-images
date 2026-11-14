@@ -130,14 +130,19 @@ const imageLibrary = [
     category: "projects"
   },
   {
-    name: "poster",
+    name: "UI",
     src: "images/ui-ux/Component 4.png",
-    category: "projects"    
+    category: "ui-ux"    
   },
   {
-    name: "poster",
+    name: "UI",
     src: "images/ui-ux/mercan ui@2x.png",
-    category: "projects"
+    category: "ui-ux"
+  },
+  {
+    name: "UI",
+    src: "images/ui-ux/Go-cart.png",
+    category: "ui-ux"
   },
   {
     name: "print",
