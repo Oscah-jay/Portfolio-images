@@ -155,6 +155,16 @@ const imageLibrary = [
     category: "ui-ux"
   },
   {
+    name: "ChillnScoop",
+    src: "images/projects/CnS Branding.png",
+    category: "projects"
+  },
+  {
+    name: "IRG",
+    src: "images/projects/IRG Branding.png",
+    category: "projects"
+  },
+  {
     name: "mobile",
     src: "images/projects/mobile.png",
     category: "projects"
