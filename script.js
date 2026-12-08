@@ -188,7 +188,14 @@ const imageLibrary = [
     name: "gocart",
     src: "images/ui-ux/gocart.png",
     category: "ui-ux"
-  }
+  },
+  {
+  name: "Ayuuto Market",
+  src: "videos/Ayuuto Market.mp4",
+  category: "projects",
+  type: "video"
+  },
+
 ];
 
 const gallery = document.getElementById("gallery");
@@ -349,6 +356,19 @@ function escapeHtml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
+}
+
+if (project.type === "video") {
+  mediaElement = `
+    <video autoplay muted loop playsinline>
+      <source src="${project.src}" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  `;
+} else {
+  mediaElement = `
+    <img src="${project.src}" alt="${project.name}">
+  `;
 }
 
 function escapeAttribute(value) {
