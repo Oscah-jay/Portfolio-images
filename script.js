@@ -40,6 +40,7 @@ const imageLibrary = [
   { name: "Agent4", src: "images/ui-ux/agent4.png", category: "ui-ux" },
   { name: "mercan", src: "images/ui-ux/Component 16.png", category: "ui-ux" },
   { name: "gocart", src: "images/ui-ux/gocart.png", category: "ui-ux" },
+  { name: "Ayuuto", src: "images/ui-ux/Hero.png", category: "ui-ux" },
   {
     name: "Ayuuto Market",
     src: "videos/Ayuuto Market.mp4",
